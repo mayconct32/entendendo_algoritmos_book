@@ -1,11 +1,11 @@
-## Como funciona a memória
+# Como funciona a memória
 
 É como se a memória do computador fosse um grande conjunto de gavetas, e cada gaveta tem seu endereço. 
 Cada vez que quer armazenar um item na memória, você pede ao computador um pouco de espaço e ele te dá um endereço no qual você pode armazenar o seu item. Se quiser armazenar múltiplos itens, existem duas maneiras para fazer isso: arrays e listas encadeadas.
 
 <br>
 
-## Arrays e listas encadeadas
+# Arrays e listas encadeadas
 
 Utilizar um array significa que todos os seus elementos estarão armazenados contiguamente (um ao lado do outro) na memória, sendo extremamente rápido para acessar de forma aleatória elementos indexados. Porém, se for necessário adicionar algum outro elemento e a próxima gaveta estiver ocupada, todos os elementos deverão se mover de lugar.
 
@@ -21,7 +21,7 @@ Já a lista encadeada é diferente, seus itens podem estar em qualquer lugar da 
 
 <br>
 
-## Ordenação por seleção
+# Ordenação por seleção
 
 Ordenação por seleção, como o próprio nome já diz, é um algoritmo de ordenação. Seu funcionamento é simples: pegue o menor elemento de uma lista e adicione a uma nova lista, faça isso repetidas vezes e no final terá uma lista ordenada.
 
@@ -34,5 +34,5 @@ Seu tempo de execução é O(n x n) ou O(n^2), porque para cada um dos elementos
 <img src="imagens/ordenacao_por_selecao.png">
 
 **Implementação em python:**
-<a href="">ordenacao_por_selecao.py</a>
+<a href="./ordenacao_por_selecao.py">ordenacao_por_selecao.py</a>
 
